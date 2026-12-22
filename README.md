@@ -26,3 +26,8 @@ Projet de [R&B.AI](https://rnb-ai.org/).
 ## Contribuer
 
 Proposez une question avec sa réponse et une source officielle, via une issue ou une pull request.
+
+## Licences
+
+- Code (`scripts/`) : [MIT](LICENSE).
+- Questions, réponses, résultats et documentation : [CC BY 4.0](LICENSE-DATA), avec attribution à R&B.AI.
